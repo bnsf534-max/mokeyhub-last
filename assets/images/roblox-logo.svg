@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <rect width="100" height="100" rx="20" fill="#111216" />
+  <g transform="rotate(-12.5 50 50)">
+    <path
+      fill-rule="evenodd"
+      clip-rule="evenodd"
+      d="M16 14C14.8954 14 14 14.8954 14 16V84C14 85.1046 14.8954 86 16 86H84C85.1046 86 86 85.1046 86 84V16C86 14.8954 85.1046 14 84 14H16ZM39 37C37.8954 37 37 37.8954 37 39V61C37 62.1046 37.8954 63 39 63H61C62.1046 63 63 62.1046 63 61V39C63 37.8954 62.1046 37 61 37H39Z"
+      fill="#ffffff"
+    />
+  </g>
+</svg>
