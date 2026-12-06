@@ -1,0 +1,249 @@
+{
+  "targetUrl": "https://paid-roblox.ai.studio/",
+  "title": "Robux - Roblox",
+  "viewport": {
+    "width": 1264,
+    "height": 749
+  },
+  "totalCaptured": 3,
+  "buttonsAndInputs": [],
+  "elements": [
+    {
+      "tag": "html",
+      "id": null,
+      "classes": [
+        "dark"
+      ],
+      "role": null,
+      "type": null,
+      "text": "Robux - Roblox",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "top": 0,
+        "left": 0,
+        "width": 1264,
+        "height": 8
+      },
+      "dimensions": {
+        "width": "1264px",
+        "height": "8px",
+        "minWidth": "0px",
+        "maxWidth": "none",
+        "minHeight": "0px",
+        "maxHeight": "none",
+        "boxSizing": "content-box"
+      },
+      "positioning": {
+        "position": "static",
+        "top": "auto",
+        "left": "auto",
+        "right": "auto",
+        "bottom": "auto",
+        "zIndex": "auto"
+      },
+      "boxModel": {
+        "margin": {
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px"
+        },
+        "padding": {
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px"
+        },
+        "border": {
+          "width": "0px",
+          "style": "none",
+          "color": "rgb(0, 0, 0)",
+          "radius": "0px"
+        }
+      },
+      "layout": {
+        "display": "block",
+        "flexDirection": "row",
+        "justifyContent": "normal",
+        "alignItems": "normal",
+        "flexWrap": "nowrap",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "typography": {
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none"
+      },
+      "styling": {
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": null,
+        "cursor": "auto"
+      }
+    },
+    {
+      "tag": "body",
+      "id": null,
+      "classes": [
+        "bg-black",
+        "text-white",
+        "antialiased"
+      ],
+      "role": null,
+      "type": null,
+      "text": null,
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "top": 8,
+        "left": 8,
+        "width": 1248,
+        "height": 0
+      },
+      "dimensions": {
+        "width": "1248px",
+        "height": "0px",
+        "minWidth": "0px",
+        "maxWidth": "none",
+        "minHeight": "0px",
+        "maxHeight": "none",
+        "boxSizing": "content-box"
+      },
+      "positioning": {
+        "position": "static",
+        "top": "auto",
+        "left": "auto",
+        "right": "auto",
+        "bottom": "auto",
+        "zIndex": "auto"
+      },
+      "boxModel": {
+        "margin": {
+          "top": "8px",
+          "right": "8px",
+          "bottom": "8px",
+          "left": "8px"
+        },
+        "padding": {
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px"
+        },
+        "border": {
+          "width": "0px",
+          "style": "none",
+          "color": "rgb(0, 0, 0)",
+          "radius": "0px"
+        }
+      },
+      "layout": {
+        "display": "block",
+        "flexDirection": "row",
+        "justifyContent": "normal",
+        "alignItems": "normal",
+        "flexWrap": "nowrap",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "typography": {
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none"
+      },
+      "styling": {
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": null,
+        "cursor": "auto"
+      }
+    },
+    {
+      "tag": "div",
+      "id": "root",
+      "classes": [],
+      "role": null,
+      "type": null,
+      "text": null,
+      "rect": {
+        "x": 8,
+        "y": 8,
+        "top": 8,
+        "left": 8,
+        "width": 1248,
+        "height": 0
+      },
+      "dimensions": {
+        "width": "1248px",
+        "height": "0px",
+        "minWidth": "0px",
+        "maxWidth": "none",
+        "minHeight": "0px",
+        "maxHeight": "none",
+        "boxSizing": "content-box"
+      },
+      "positioning": {
+        "position": "static",
+        "top": "auto",
+        "left": "auto",
+        "right": "auto",
+        "bottom": "auto",
+        "zIndex": "auto"
+      },
+      "boxModel": {
+        "margin": {
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px"
+        },
+        "padding": {
+          "top": "0px",
+          "right": "0px",
+          "bottom": "0px",
+          "left": "0px"
+        },
+        "border": {
+          "width": "0px",
+          "style": "none",
+          "color": "rgb(0, 0, 0)",
+          "radius": "0px"
+        }
+      },
+      "layout": {
+        "display": "block",
+        "flexDirection": "row",
+        "justifyContent": "normal",
+        "alignItems": "normal",
+        "flexWrap": "nowrap",
+        "gap": "normal",
+        "gridTemplateColumns": "none"
+      },
+      "typography": {
+        "fontFamily": "\"Times New Roman\"",
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textAlign": "start",
+        "textTransform": "none"
+      },
+      "styling": {
+        "color": "rgb(0, 0, 0)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "boxShadow": null,
+        "cursor": "auto"
+      }
+    }
+  ]
+}

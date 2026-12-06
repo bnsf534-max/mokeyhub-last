@@ -1,0 +1,23 @@
+{
+  "targetUrl": "https://paid-roblox.ai.studio/",
+  "timestamp": "2026-10-31T20:00:50.106Z",
+  "title": "Robux - Roblox",
+  "bodyClass": "bg-black text-white antialiased",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "stylesheets": [
+    "/assets/index-DzImwISM.css"
+  ],
+  "images": [
+    "/roblox-logo.svg"
+  ],
+  "fonts": [
+    "/fonts/BuilderExtended-SemiBold-600.otf",
+    "/fonts/BuilderExtended-Bold-700.otf",
+    "/fonts/BuilderExtended-ExtraBold-800.otf",
+    "/fonts/BuilderSans-Regular-400.otf"
+  ],
+  "interactiveControls": []
+}
